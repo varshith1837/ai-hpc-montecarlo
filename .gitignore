@@ -1,0 +1,85 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++ compiled binaries and executables
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# PyTorch and Machine Learning model checkpoints / weights
+*.pth
+*.pt
+*.h5
+*.pb
+*.onnx
+*.ckpt
+
+# Datasets and large binary data files
+*.npz
+*.npy
+*.csv
+*.tsv
+*.xlsx
+*.pkl
+*.pickle
+*.joblib
+*.db
+*.sqlite
+
+# LaTeX auxiliary files (generated during compilation)
+*.aux
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.maf
+*.mtc
+*.mtc0
+*.nav
+*.nlo
+*.out
+*.pdfsync
+*.pgf
+*.pre
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdy
+*.tdo
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+pyenv/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
