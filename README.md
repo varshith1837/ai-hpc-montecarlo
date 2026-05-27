@@ -4,7 +4,7 @@
 
 ---
 
-## 🌟 Executive Summary
+## Executive Summary
 
 This repository implements a state-of-the-art **AI–HPC Hybrid framework** for Definite Numerical Integration via Monte Carlo simulations. 
 
@@ -16,7 +16,7 @@ Monte Carlo (MC) integration is a vital stochastic numerical method particularly
 
 ---
 
-## ⚙️ Key Technical Features
+## Key Technical Features
 
 1. **High-Performance Computation (HPC):**
    - **Parallel OpenMP C Kernels**: Multi-threaded random sampling written in optimized C to achieve high-performance raw calculations.
@@ -33,7 +33,7 @@ Monte Carlo (MC) integration is a vital stochastic numerical method particularly
 
 ---
 
-## 🏗️ Architecture & Pipeline Flow
+## Architecture & Pipeline Flow
 
 The workflow operates in a fully integrated feedback loop between the HPC parallel generation layer and the deep learning prediction/halting layers:
 
@@ -56,7 +56,7 @@ graph TD
 
 ---
 
-## 📊 Performance & Accuracy Results
+## Performance & Accuracy Results
 
 Our framework was evaluated on the 2D definite integral:
 $$I = \int_0^1 \int_0^1 e^{-(x^2 + y^2)} \, dx \, dy$$
@@ -87,7 +87,7 @@ We measured computational times under varying Multiprocessing Worker counts (pro
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 The project is structured into two main packages, representing the **Mid Review** stage and the fully-optimized **Final Review** pipeline:
 
@@ -126,9 +126,9 @@ AI-HPC/
 
 ---
 
-## 🚀 Setup & Reproducibility Guide
+## Setup & Reproducibility Guide
 
-### 📋 Prerequisites
+### Prerequisites
 Ensure you have the following installed on your system:
 - **Python 3.8+**
 - **C Compiler with OpenMP support** (e.g., `gcc` via MinGW-w64 on Windows, or MSVC `cl` compiler)
@@ -137,7 +137,7 @@ Ensure you have the following installed on your system:
   pip install numpy torch matplotlib
   ```
 
-### 🔨 Compilation
+### Compilation
 The system will automatically attempt to compile `monte_carlo_omp.c` when you run the main script. If you want to compile it manually, execute:
 
 - **Using GCC (Recommended)**:
@@ -149,14 +149,14 @@ The system will automatically attempt to compile `monte_carlo_omp.c` when you ru
   cl /O2 /openmp Final/monte_carlo_omp.c /Fe:Final/monte_carlo_omp.exe
   ```
 
-### ⚡ Running the Pipeline
+### Running the Pipeline
 To execute the complete end-to-end pipeline (compilation, data generation, training, inference, halting, speedup calculations, plotting, and dashboard construction), run:
 ```bash
 cd Final
 python main.py
 ```
 
-### 📊 Viewing the Dashboard
+### Viewing the Dashboard
 Once the run finishes, open the generated **`results/dashboard.html`** in any web browser to view the interactive diagnostics panel!
 
 ---
