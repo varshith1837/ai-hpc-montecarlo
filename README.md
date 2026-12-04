@@ -161,7 +161,7 @@ Once the run finishes, open the generated **`results/dashboard.html`** in any we
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 - **Multi-Dimensional Scaling**: Extending the AI trajectory matching to integrals of dimension $D > 10$.
 - **Transformer-based Predictors**: Utilizing Attention-based sequence architectures to improve temporal modeling on highly noisy paths.
 - **GPU-Accelerated Simulation**: Porting the parallel random sampling code from OpenMP C to CUDA/HIP for massive GPU scaling.
