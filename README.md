@@ -1,4 +1,4 @@
-# AI–HPC Hybrid Monte Carlo Integration with AI-Based Convergence Acceleration
+# DL–HPC Hybrid Monte Carlo Integration with AI-Based Convergence Acceleration
 
 > **Accelerating stochastic high-accuracy numerical estimation by coupling parallel OpenMP computing with time-series deep learning (LSTM, GRU, MLP, and Ensembles).**
 
@@ -12,7 +12,7 @@ Monte Carlo (MC) integration is a vital stochastic numerical method particularly
 
 **Our Hybrid Solution:** We combine a high-performance **parallelized C code (compiled with OpenMP)** and **Python multiprocessing** with **Deep Learning sequence models (LSTM, GRU, MLP)**. 
 - By running the HPC simulation only up to a partial checkpoint (e.g., **50% of total samples**), we feed the intermediate convergence trajectory into our time-series models. 
-- The AI models learn to predict the final fully-converged integral value, filtering out statistical noise and **saving over 50% in computational costs** while actually **improving accuracy** over the full Monte Carlo run.
+- The models learn to predict the final fully-converged integral value, filtering out statistical noise and **saving over 50% in computational costs** while actually **improving accuracy** over the full Monte Carlo run.
 
 ---
 
